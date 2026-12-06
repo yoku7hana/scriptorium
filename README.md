@@ -35,6 +35,7 @@ Every language and tool is marked with [Feathercount](https://github.com/yoku7ha
 ![Fledged 足以飞翔](nib/LXVF_0003.png) Fledged 足以飞翔
 
 ### 📂 lingua list 语言列表
+1. ![Incubating 孵化中](nib/LXVF_0001.png) [<lang> <中文>](lingua/<lang>/)
 
 
 ### 📂 nib list 工具列表
